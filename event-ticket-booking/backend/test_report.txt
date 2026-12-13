@@ -1,0 +1,39 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.6, pytest-8.3.3, pluggy-1.7.0
+rootdir: C:\Users\udayd\OneDrive\Desktop\Project-Incubyte\event-ticket-booking\pythonProject\backend
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.16.0, cov-5.0.0
+collected 74 items
+
+tests\test_auth.py .................                                     [ 22%]
+tests\test_bookings.py ..............................                    [ 63%]
+tests\test_events.py ...........................                         [100%]
+
+============================== warnings summary ===============================
+..\.venv\Lib\site-packages\starlette\testclient.py:40
+  C:\Users\udayd\OneDrive\Desktop\Project-Incubyte\event-ticket-booking\pythonProject\.venv\Lib\site-packages\starlette\testclient.py:40: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+
+---------- coverage: platform win32, python 3.12.6-final-0 -----------
+Name                      Stmts   Miss  Cover   Missing
+-------------------------------------------------------
+app\__init__.py               0      0   100%
+app\config.py                 5      0   100%
+app\database.py              11      4    64%   18-22
+app\deps.py                  23      1    96%   26
+app\main.py                  13      2    85%   13-14
+app\models.py                33      0   100%
+app\routers\__init__.py       0      0   100%
+app\routers\auth.py          27      0   100%
+app\routers\bookings.py      29      0   100%
+app\routers\events.py        86      0   100%
+app\schemas.py               62      0   100%
+app\security.py              14      0   100%
+app\seed_admin.py            15     15     0%   2-22
+-------------------------------------------------------
+TOTAL                       318     22    93%
+
+======================= 74 passed, 1 warning in 44.48s ========================

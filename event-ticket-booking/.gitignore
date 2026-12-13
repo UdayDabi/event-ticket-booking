@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.db
+.env
+.coverage
+htmlcov/
+.pytest_cache/
+.idea/
+node_modules/

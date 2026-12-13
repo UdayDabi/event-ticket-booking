@@ -5468,8 +5468,7 @@ src/api.js
 
 js
 // Small fetch wrapper: adds the JWT, parses JSON and turns API errors into Error messages.
-const BASE = import.meta.env.VITE_API_URL || "http://localhost:8000";
-
+const BASE = import.meta.env.VITE_API_URL || "https://event-ticket-booking-fc73.onrender.com";
 export const getToken = () => localStorage.getItem("token");
 
 function errorMessage(data, status) {
